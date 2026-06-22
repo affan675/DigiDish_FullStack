@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "name": "Misal Pav",
+        "price": 119.00,
+        "description": "Spicy sprouted lentil curry topped with crunchy farsan and served with buttered pav, a Maharashtrian delight.",
+        "image": "misalpav.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Vada Pav",
+        "price": 59.00,
+        "description": "Mumbai’s signature snack – spicy potato fritter stuffed in a pav bun, served with chutneys.",
+        "image": "vada.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Chicken Biryani",
+        "price": 209.00,
+        "description": "Aromatic basmati rice cooked with succulent chicken pieces and traditional spices.",
+        "image": "affanfavourbiri.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Pav Bhaji",
+        "price": 179.00,
+        "description": "Thick, buttery vegetable mash served with soft pav buns – a street food classic!",
+        "image": "pavbhaji.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Chicken Kathi Roll",
+        "price": 179.00,
+        "description": "Soft roti rolled with juicy chicken filling, onions, and a dash of spice.",
+        "image": "kathi.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Samosa (10 pcs)",
+        "price": 79.00,
+        "description": "Crispy fried pastry filled with spiced potatoes and peas.",
+        "image": "samosa.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Pani Puri",
+        "price": 49.00,
+        "description": "Crispy puris stuffed with spicy, tangy water – the ultimate street food snack!",
+        "image": "purifuchka.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Tandoori Chicken (full)",
+        "price": 269.00,
+        "description": "Smoky, charred chicken marinated in yogurt and spices, cooked to perfection in a tandoor.",
+        "image": "tandoori.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Butter Chicken & Naan",
+        "price": 389.00,
+        "description": "Creamy tomato-based curry with tender chicken, served with fluffy naan bread.",
+        "image": "naan.png"
+    },
+    {
+        "id": 10,
+        "name": "Momos (Non-Veg)",
+        "price": 119.00,
+        "description": "Soft steamed dumplings filled with tasty fillings – a Tibetan treat.",
+        "image": "momo.jpg"
+    },
+    {
+        "id": 11,
+        "name": "French Fries",
+        "price": 119.00,
+        "description": "Crispy fries or nachos topped with cheesy, spicy goodness – perfect munchies!",
+        "image": "fries.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Burger",
+        "price": 149.00,
+        "description": "Juicy patties with fresh toppings in a soft bun – a satisfying bite!",
+        "image": "burgur.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Pasta",
+        "price": 179.00,
+        "description": "Creamy or tangy pasta dishes with perfectly cooked pasta and rich sauce.",
+        "image": "Pasta.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Pizza",
+        "price": 199.00,
+        "description": "Thin-crust pizza loaded with toppings like paneer, chicken, or veggies.",
+        "image": "pizza.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Milkshake",
+        "price": 119.00,
+        "description": "Rich, creamy shakes and chilled coffees to refresh your day!",
+        "image": "milk.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Masala Chai",
+        "price": 15.00,
+        "description": "Traditional Indian tea brewed with warming spices, sweetened to perfection.",
+        "image": "tea.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Cold Coffee",
+        "price": 49.00,
+        "description": "Chilled, frothy coffee blended with ice and milk – a refreshing treat",
+        "image": "cold.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Cappuccino",
+        "price": 119.00,
+        "description": "Smooth espresso topped with a creamy layer of steamed milk and foam.",
+        "image": "cup.jpg"
+    }
+]
